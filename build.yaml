@@ -22,11 +22,3 @@ include:
   - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: settings_reset
-  - board: nice_nano//zmk
-    shield: corne_left
-    snippet: zmk-usb-logging
-    artifact-name: corne_left_debug
-  - board: nice_nano//zmk
-    shield: corne_right
-    snippet: zmk-usb-logging
-    artifact-name: corne_right_debug
